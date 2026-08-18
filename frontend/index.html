@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta
+      name="description"
+      content="CivicPulse AI - Report. Resolve. Improve. Turn citizen reports into intelligent, trackable government action."
+    />
+    <title>CivicPulse AI — Report. Resolve. Improve.</title>
+    <script>
+      // Applied before React mounts so there's no flash of the wrong theme.
+      // Mirrors the logic in src/contexts/ThemeContext.tsx -- keep in sync.
+      (function () {
+        try {
+          var stored = localStorage.getItem('civicpulse-theme')
+          var dark = stored === 'dark' || (!stored && matchMedia('(prefers-color-scheme: dark)').matches)
+          if (dark) document.documentElement.classList.add('dark')
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

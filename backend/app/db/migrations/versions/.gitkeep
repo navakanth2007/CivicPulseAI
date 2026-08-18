@@ -1,0 +1,7 @@
+No revisions yet. The current schema comes from backend/db/init/001_schema.sql
+and 002_magic_link.sql (executed once by the Postgres container on first
+boot); Alembic takes over for anything added after that baseline. A "baseline"
+revision that codifies 001_schema.sql/002_magic_link.sql as revision zero is a
+reasonable next addition but was left out of this pass to avoid hand-writing
+an unverified migration (no Python interpreter was available to run
+`alembic revision --autogenerate` and check it).

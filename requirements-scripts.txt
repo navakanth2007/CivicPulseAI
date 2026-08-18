@@ -1,0 +1,14 @@
+# Dependencies for the standalone scripts in scripts/ (seed_data.py,
+# ingest_knowledge.py). These talk to Postgres directly via psycopg and do
+# NOT depend on the backend/app package, so they can be run from a bare
+# virtualenv without installing the full backend.
+#
+#   pip install -r requirements-scripts.txt
+#
+# If backend/requirements.txt already pins psycopg[binary] and
+# scikit-learn at compatible versions, installing that instead is fine too
+# -- these scripts don't need anything beyond what's listed here.
+
+psycopg[binary]>=3.1,<4
+scikit-learn>=1.3,<2
+numpy>=1.24
